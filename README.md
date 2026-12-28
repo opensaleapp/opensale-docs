@@ -1,10 +1,10 @@
 # OpenSale
 
-> This repository holds the documentation for the `opensale` package and its issue tracker. Report a theme that renders wrong or a bug under [Issues](https://github.com/loperdev/opensale-docs/issues), and ask questions in [Discussions](https://github.com/loperdev/opensale-docs/discussions). The package's source code is not public yet.
+> This repository holds the documentation for the `opensale` package and its issue tracker. Report a theme that renders wrong or a bug under [Issues](https://github.com/opensaleapp/opensale-docs/issues), and ask questions in [Discussions](https://github.com/opensaleapp/opensale-docs/discussions). The package's source code is not public yet.
 
 Preview a Liquid storefront theme on your own machine with one command, against a sample store or your own products.
 
-![Demo, about 30 seconds: a theme's templates/index.json open in VS Code with the OpenSale preview beside it showing the storefront from the sample store; the hero heading setting is changed to "Handmade for slow mornings", and on save the preview reloads with the new heading; a typo in a section type is saved, the Problems panel lists it on line 23, and fixing it clears the problem](https://raw.githubusercontent.com/loperdev/opensale-docs/main/media/demo.gif)
+![Demo, about 30 seconds: a theme's templates/index.json open in VS Code with the OpenSale preview beside it showing the storefront from the sample store; the hero heading setting is changed to "Handmade for slow mornings", and on save the preview reloads with the new heading; a typo in a section type is saved, the Problems panel lists it on line 23, and fixing it clears the problem](https://raw.githubusercontent.com/opensaleapp/opensale-docs/main/media/demo.gif)
 
 ## Quick start
 

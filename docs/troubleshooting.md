@@ -37,7 +37,7 @@ Put the two side by side with the same content and settings: the theme on the st
 
 ### What to report
 
-Open a [Theme renders wrong](https://github.com/loperdev/opensale-docs/issues/new?template=theme-renders-wrong.yml) issue with:
+Open a [Theme renders wrong](https://github.com/opensaleapp/opensale-docs/issues/new?template=theme-renders-wrong.yml) issue with:
 
 - the theme's name and version (most themes record them in `config/settings_schema.json`, under `theme_info`);
 - the page's path, such as `/products/stoneware-mug`;
@@ -155,6 +155,6 @@ These notes come from the code. Windows is not yet part of the test runs, so rep
 
 ## Reporting a problem
 
-- A theme renders differently from where it was built: the [Theme renders wrong](https://github.com/loperdev/opensale-docs/issues/new?template=theme-renders-wrong.yml) template.
-- Anything else that is broken: the [Bug](https://github.com/loperdev/opensale-docs/issues/new?template=bug.yml) template.
-- Questions: [GitHub Discussions](https://github.com/loperdev/opensale-docs/discussions).
+- A theme renders differently from where it was built: the [Theme renders wrong](https://github.com/opensaleapp/opensale-docs/issues/new?template=theme-renders-wrong.yml) template.
+- Anything else that is broken: the [Bug](https://github.com/opensaleapp/opensale-docs/issues/new?template=bug.yml) template.
+- Questions: [GitHub Discussions](https://github.com/opensaleapp/opensale-docs/discussions).
