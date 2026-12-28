@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for reporting. Please do not attach theme files unless the theme's licence lets you share them: its name and version are usually enough.
-        Before you start, run `npx opensale check ./your-theme` and look at the terminal for lines starting with `!`. [Troubleshooting](https://github.com/loperdev/opensale-docs/blob/main/docs/troubleshooting.md#my-theme-looks-wrong) covers common causes.
+        Before you start, run `npx opensale check ./your-theme` and look at the terminal for lines starting with `!`. [Troubleshooting](https://github.com/opensaleapp/opensale-docs/blob/main/docs/troubleshooting.md#my-theme-looks-wrong) covers common causes.
   - type: input
     id: theme
     attributes:

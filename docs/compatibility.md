@@ -165,4 +165,4 @@ The sweep tooling is not public yet. If a theme renders wrong, report it with th
 
 ## Reporting a theme that breaks
 
-Open a [Theme renders wrong](https://github.com/loperdev/opensale-docs/issues/new?template=theme-renders-wrong.yml) issue with the theme's name and version, the page, what you expected and what you saw, and the output of `npx opensale check ./my-theme --json`. [Troubleshooting](troubleshooting.md#what-to-report) lists what helps most. Please do not attach theme files unless the theme's licence lets you share them.
+Open a [Theme renders wrong](https://github.com/opensaleapp/opensale-docs/issues/new?template=theme-renders-wrong.yml) issue with the theme's name and version, the page, what you expected and what you saw, and the output of `npx opensale check ./my-theme --json`. [Troubleshooting](troubleshooting.md#what-to-report) lists what helps most. Please do not attach theme files unless the theme's licence lets you share them.
